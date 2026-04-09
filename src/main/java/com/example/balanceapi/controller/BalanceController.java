@@ -55,17 +55,7 @@ public class BalanceController {
                 long delayMs = balanceService.calculateDelayPerPacket(totalPackets);
                 long responseTime = balanceService.getResponseTime();
 
-                // ── Packet 1: meta ──────────────────────────────────────
-//                ObjectNode meta = objectMapper.createObjectNode();
-//                meta.put("packet", 1);
-//                meta.put("type", "meta");
-//                meta.put("totalPackets", totalPackets);
-//                meta.put("delayPerPacketMs", delayMs);
-//                meta.put("totalResponseTimeMs", responseTime);
-//                meta.put("timestamp", Instant.now().toString());
-//                writer.println(objectMapper.writeValueAsString(meta));
-//                writer.flush();
-//                Thread.sleep(delayMs);
+                Thread.sleep(delayMs);
 
                 // ── Data packets: one per field/array-element (generic) ─
                 int packetNum = 2;
@@ -80,15 +70,7 @@ public class BalanceController {
                     Thread.sleep(delayMs);
                 }
 
-//                // ── Final packet: done ──────────────────────────────────
-//                ObjectNode done = objectMapper.createObjectNode();
-//                done.put("packet", packetNum);
-//                done.put("type", "done");
-//                done.put("status", "complete");
-//                done.put("totalPacketsSent", packetNum);
-//                done.put("timestamp", Instant.now().toString());
-//                writer.println(objectMapper.writeValueAsString(done));
-//                writer.flush();
+
 
             } catch (InterruptedException e) {
                 Thread.currentThread().interrupt();
