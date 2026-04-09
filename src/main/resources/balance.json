@@ -1,0 +1,238 @@
+{
+  "balanceDetails": [
+    {
+      "productId": "104958",
+      "productName": "5GB data",
+      "resources": [
+        {
+          "uomCode": "DATA",
+          "uomListId": null,
+          "type": "KB",
+          "maxAllocatedQuantity": "5242880.0",
+          "maximumQuantity": "5242880.0",
+          "availableQuantity": "5242880.0",
+          "usageQuantity": "0.0",
+          "thresholdQuantity": null,
+          "carriedOverQuantity": null,
+          "endDateTime": "2023-09-06T00:59:59.000+0100",
+          "startDateTime": "2023-06-06T01:00:00.000+0100"
+        }
+      ]
+    },
+    {
+      "productId": "106179",
+      "productName": "Red+ Leader",
+      "resources": [
+        {
+          "uomCode": "DATA",
+          "uomListId": null,
+          "type": "KB",
+          "maxAllocatedQuantity": "5242880.0",
+          "maximumQuantity": "5242880.0",
+          "availableQuantity": "5242880.0",
+          "usageQuantity": "0.0",
+          "thresholdQuantity": null,
+          "carriedOverQuantity": null,
+          "endDateTime": "2023-09-06T00:59:59.000+0100",
+          "startDateTime": "2023-06-06T01:00:00.000+0100"
+        }
+      ]
+    },
+    {
+      "productId": "114501",
+      "productName": "Premium Rate 5GBP Extra",
+      "resources": [
+        {
+          "uomCode": "MONETARY",
+          "uomListId": null,
+          "type": "Pence",
+          "maxAllocatedQuantity": "500.0",
+          "maximumQuantity": "500.0",
+          "availableQuantity": "500.0",
+          "usageQuantity": "0.0",
+          "thresholdQuantity": null,
+          "carriedOverQuantity": null,
+          "endDateTime": "2023-01-16T23:59:59.000+0000",
+          "startDateTime": "2022-10-19T01:00:00.000+0100"
+        }
+      ]
+    },
+    {
+      "productId": "114510",
+      "productName": "International 200 Minutes Extra 100 destinations",
+      "resources": [
+        {
+          "uomCode": "International Minutes",
+          "uomListId": null,
+          "type": "Pence",
+          "maxAllocatedQuantity": "500.0",
+          "maximumQuantity": "500.0",
+          "availableQuantity": "500.0",
+          "usageQuantity": "0.0",
+          "thresholdQuantity": null,
+          "carriedOverQuantity": null,
+          "endDateTime": "2023-01-16T23:59:59.000+0000",
+          "startDateTime": "2022-10-19T01:00:00.000+0100"
+        }
+      ]
+    },
+    {
+      "productId": "105672",
+      "productName": "50 Euro EU RoW data spend cap",
+      "resources": [
+        {
+          "uomCode": "DATA",
+          "uomListId": null,
+          "type": "KB",
+          "maxAllocatedQuantity": "5242880.0",
+          "maximumQuantity": "5242880.0",
+          "availableQuantity": "5242880.0",
+          "usageQuantity": "0.0",
+          "thresholdQuantity": null,
+          "carriedOverQuantity": null,
+          "endDateTime": "2023-01-16T23:59:59.000+0000",
+          "startDateTime": "2022-10-19T01:00:00.000+0100"
+        }
+      ]
+    },
+    {
+      "productId": "120632",
+      "productName": "TBYB Plan 10GB",
+      "resources": [
+        {
+          "uomCode": "VOICE",
+          "uomListId": null,
+          "type": "unlimited",
+          "maxAllocatedQuantity": null,
+          "maximumQuantity": null,
+          "availableQuantity": null,
+          "usageQuantity": "0.0",
+          "thresholdQuantity": null,
+          "carriedOverQuantity": null,
+          "endDateTime": "2025-12-18T23:59:59.000+0000",
+          "startDateTime": "2022-10-10T01:00:00.000+0100"
+        },
+        {
+          "uomCode": "SMS",
+          "uomListId": null,
+          "type": "unlimited",
+          "maxAllocatedQuantity": null,
+          "maximumQuantity": null,
+          "availableQuantity": null,
+          "usageQuantity": "0.0",
+          "thresholdQuantity": null,
+          "carriedOverQuantity": null,
+          "endDateTime": "2025-12-18T23:59:59.000+0000",
+          "startDateTime": "2022-10-10T01:00:00.000+0100"
+        },
+        {
+          "uomCode": "MMS",
+          "uomListId": null,
+          "type": "unlimited",
+          "maxAllocatedQuantity": null,
+          "maximumQuantity": null,
+          "availableQuantity": null,
+          "usageQuantity": "0.0",
+          "thresholdQuantity": null,
+          "carriedOverQuantity": null,
+          "endDateTime": "2025-12-18T23:59:59.000+0000",
+          "startDateTime": "2022-10-10T01:00:00.000+0100"
+        },
+        {
+          "uomCode": "DATA",
+          "uomListId": null,
+          "type": "KB",
+          "maxAllocatedQuantity": "10485760.0",
+          "maximumQuantity": "10485760.0",
+          "availableQuantity": "0.0",
+          "usageQuantity": "10485000.0",
+          "thresholdQuantity": null,
+          "carriedOverQuantity": null,
+          "endDateTime": "2025-12-18T23:59:59.000+0000",
+          "startDateTime": "2022-10-10T01:00:00.000+0100"
+        }
+      ]
+    }
+  ],
+  "fullStackResources": [
+    {
+      "uomCode": "MONETARY",
+      "uomListId": null,
+      "type": "Pence",
+      "maxAllocatedQuantity": "500.0",
+      "maximumQuantity": "500.0",
+      "availableQuantity": "500.0",
+      "usageQuantity": "0.0",
+      "thresholdQuantity": null,
+      "carriedOverQuantity": null,
+      "endDateTime": null,
+      "startDateTime": null
+    },
+    {
+      "uomCode": "INTLVOICE",
+      "uomListId": null,
+      "type": "Pence",
+      "maxAllocatedQuantity": "500.0",
+      "maximumQuantity": "500.0",
+      "availableQuantity": "100.0",
+      "usageQuantity": "400.0",
+      "thresholdQuantity": null,
+      "carriedOverQuantity": null,
+      "endDateTime": null,
+      "startDateTime": null
+    },
+    {
+      "uomCode": "VOICE",
+      "uomListId": null,
+      "type": "unlimited",
+      "maxAllocatedQuantity": null,
+      "maximumQuantity": null,
+      "availableQuantity": null,
+      "usageQuantity": "0.0",
+      "thresholdQuantity": null,
+      "carriedOverQuantity": null,
+      "endDateTime": null,
+      "startDateTime": null
+    },
+    {
+      "uomCode": "SMS",
+      "uomListId": null,
+      "type": "unlimited",
+      "maxAllocatedQuantity": null,
+      "maximumQuantity": null,
+      "availableQuantity": null,
+      "usageQuantity": "0.0",
+      "thresholdQuantity": null,
+      "carriedOverQuantity": null,
+      "endDateTime": null,
+      "startDateTime": null
+    },
+    {
+      "uomCode": "MMS",
+      "uomListId": null,
+      "type": "unlimited",
+      "maxAllocatedQuantity": null,
+      "maximumQuantity": null,
+      "availableQuantity": null,
+      "usageQuantity": "0.0",
+      "thresholdQuantity": null,
+      "carriedOverQuantity": null,
+      "endDateTime": null,
+      "startDateTime": null
+    },
+    {
+      "uomCode": "DATA",
+      "uomListId": null,
+      "type": "KB",
+      "maxAllocatedQuantity": "10485760.0",
+      "maximumQuantity": "10485760.0",
+      "availableQuantity": "760.0",
+      "usageQuantity": "10485000.0",
+      "thresholdQuantity": null,
+      "carriedOverQuantity": null,
+      "endDateTime": null,
+      "startDateTime": null
+    }
+  ],
+  "allowanceRenew": "1"
+}

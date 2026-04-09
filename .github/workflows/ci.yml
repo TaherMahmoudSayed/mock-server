@@ -1,0 +1,77 @@
+name: Build & Test
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      # ── 1. Checkout ──────────────────────────────────────────
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      # ── 2. Set up Java 17 ────────────────────────────────────
+      - name: Set up JDK 17
+        uses: actions/setup-java@v3
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: maven
+
+      # ── 3. Build ─────────────────────────────────────────────
+      - name: Build with Maven
+        run: mvn clean package -DskipTests
+
+      # ── 4. Run Tests ─────────────────────────────────────────
+      - name: Run tests
+        run: mvn test
+
+      # ── 5. Start app in background ───────────────────────────
+      - name: Start application
+        run: |
+          java -jar target/balance-api-1.0.0.jar &
+          echo "Waiting for app to start..."
+          sleep 15
+
+      # ── 6. Test /api/health ──────────────────────────────────
+      - name: Test health endpoint
+        run: |
+          response=$(curl -s http://localhost:8080/api/health)
+          echo "Health response: $response"
+          echo $response | grep -q '"status":"UP"' && echo "✅ Health check passed" || exit 1
+
+      # ── 7. Test /api/getBalance (streaming) ──────────────────
+      - name: Test getBalance streaming endpoint
+        run: |
+          echo "Testing streaming endpoint..."
+          response=$(curl -s --max-time 30 http://localhost:8080/api/getBalance)
+          echo "Streaming response:"
+          echo "$response"
+          echo "$response" | grep -q '"type":"meta"' && echo "✅ Streaming endpoint passed" || exit 1
+          echo "$response" | grep -q '"type":"done"' && echo "✅ Stream completed successfully" || exit 1
+
+      # ── 8. Test /api/getBalanceTimeout ───────────────────────
+      - name: Test getBalanceTimeout endpoint
+        run: |
+          echo "Testing timeout simulation endpoint (will wait socket.responseTime)..."
+          start=$(date +%s%3N)
+          response=$(curl -s --max-time 30 http://localhost:8080/api/getBalanceTimeout)
+          end=$(date +%s%3N)
+          elapsed=$((end - start))
+          echo "Response received after ${elapsed}ms"
+          echo "Response: $response"
+          echo "$response" | grep -q '"status":"success"' && echo "✅ Timeout simulation endpoint passed" || exit 1
+          echo "✅ Total elapsed time: ${elapsed}ms"
+
+      # ── 9. Upload JAR as artifact ────────────────────────────
+      - name: Upload JAR
+        uses: actions/upload-artifact@v3
+        with:
+          name: balance-api-jar
+          path: target/balance-api-1.0.0.jar
